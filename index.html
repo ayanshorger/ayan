@@ -3,749 +3,603 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ayan Shorger | Full Stack Python Developer</title>
-  
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <title>Ayan Shorger — Full Stack Python Developer | Django, Automation &amp; AI</title>
+  <meta name="description" content="Ayan Shorger is a Full Stack Python Developer (Django, Flask, React) building internal tools, automation and AI-powered web apps. Currently at Golden Birds Mining; MCA at RIET Jaipur." />
+  <meta name="author" content="Ayan Shorger" />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="canonical" href="https://ayanshorger.github.io/ayan/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Ayan Shorger — Full Stack Python Developer" />
+  <meta property="og:description" content="I turn manual work into reliable Python software — internal tools, web apps and AI features." />
+  <meta property="og:url" content="https://ayanshorger.github.io/ayan/" />
+  <meta property="og:image" content="https://ayanshorger.github.io/ayan/assets/images/opt/ayanimg.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ayan Shorger",
+    "jobTitle": "Full Stack Python Developer",
+    "worksFor": { "@type": "Organization", "name": "Golden Birds Mining Pvt. Ltd." },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Rajasthan Institute of Engineering & Technology (RIET), Jaipur" },
+      { "@type": "CollegeOrUniversity", "name": "RNT PG College, Kapasan" }
+    ],
+    "address": { "@type": "PostalAddress", "addressRegion": "Rajasthan", "addressCountry": "IN" },
+    "email": "mailto:ayanshorger@gmail.com",
+    "url": "https://ayanshorger.github.io/ayan/",
+    "image": "https://ayanshorger.github.io/ayan/assets/images/opt/ayanimg.jpg",
+    "sameAs": ["https://github.com/ayanshorger", "https://www.linkedin.com/in/ayan-shorger/"],
+    "knowsAbout": ["Python", "Django", "Flask", "FastAPI", "React", "PostgreSQL", "Automation", "Machine Learning", "Generative AI"]
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0c0f'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23ffd43b'>&gt;_</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  
-  <!-- Font Awesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  
-  <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-  <!-- Navigation Bar -->
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
   <header class="header" id="header">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">
-        <span class="nav-logo-tag">&lt;</span><span class="nav-logo-text">Ayan Shorger</span><span class="nav-logo-tag">/&gt;</span>
+      <a href="#home" class="logo" aria-label="Ayan Shorger — home">
+        <span class="logo-prompt">~/</span>ayan<span class="logo-cursor">_</span>
       </a>
 
-      <nav class="nav-menu" id="nav-menu">
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link active">HOME</a></li>
-          <li><a href="#about" class="nav-link">ABOUT</a></li>
-          <li><a href="#skills" class="nav-link">SKILLS</a></li>
-          <li><a href="#projects" class="nav-link">PROJECTS</a></li>
-          <li><a href="#experience" class="nav-link">EXPERIENCE</a></li>
-          <li><a href="#education" class="nav-link">EDUCATION</a></li>
-          <li><a href="#highlights" class="nav-link">HIGHLIGHTS</a></li>
-          <li><a href="#contact" class="nav-link">CONTACT</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#stack" class="nav-link">Stack</a></li>
+          <li><a href="#recognition" class="nav-link">Recognition</a></li>
+          <li class="nav-mobile-only"><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
-        <i class="fas fa-bars"></i>
-      </button>
+      <div class="nav-actions">
+        <button class="kbd-btn" id="cmdk-open" type="button" aria-label="Open command palette"><i class="fas fa-magnifying-glass"></i><kbd>Ctrl K</kbd></button>
+        <a href="assets/Ayan Shorger Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fas fa-file-arrow-down"></i><span>Résumé</span></a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-hire">Let's talk</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section (Distinctive Personal Developer Identity) -->
-    <section class="hero-section" id="home">
-      <div class="container">
-        <div class="hero-content">
-          <!-- Live Status Indicator -->
-          <div class="status-pill">
-            <span class="status-dot"></span>
-            <span>Available for Full-Time Roles &amp; Projects</span>
-          </div>
+  <main id="main">
 
-          <div class="hero-badge">
-            <span class="code-tag" id="rotating-tag">&lt; Ayan.Com | Full-Stack &amp; AI /&gt;</span>
-          </div>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill"><span class="status-dot"></span> Available for full-time roles &amp; freelance</div>
 
           <h1 class="hero-title">
-            I'm <span class="name-highlight">Ayan Shorger</span>
+            I turn manual work into <em class="serif">reliable</em> <span class="hl">Python</span> software.
           </h1>
 
           <p class="hero-description">
-            Full Stack Python Developer &amp; MCA Student at <strong>RIET College, Jaipur</strong>. <strong>Internal Tools</strong> &amp; <strong>Automation Developer</strong> at <strong> Golden Birds Mining Pvt Ltd </strong>
+            I'm <strong>Ayan Shorger</strong>, a full-stack Python developer. I build internal tools, business web apps and
+            AI-powered features with Django, Flask &amp; React — currently at <strong>Golden Birds Mining</strong>.
           </p>
 
           <div class="hero-actions">
-            <a href="assets/Ayan Shorger Resume.pdf" target="_blank" class="btn btn-primary">
-              <i class="fas fa-file-download"></i> VIEW RESUME
-            </a>
-            <a href="#contact" class="btn btn-glass">
-              <i class="fas fa-paper-plane play-icon"></i> GET IN TOUCH
-            </a>
-            <a href="#projects" class="btn btn-outline">
-              EXPLORE PROJECTS
-            </a>
+            <a href="#work" class="btn btn-primary">View case studies <i class="fas fa-arrow-down"></i></a>
+            <a href="assets/Ayan Shorger Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fas fa-file-arrow-down"></i> Download résumé</a>
           </div>
 
-          <!-- Quick Highlight Metrics Strip -->
-          <div class="hero-stats-strip">
-            <!-- <div class="hero-stat-item">
-              <span class="hero-stat-num">8.67</span>
-              <span class="hero-stat-label">BCA CGPA</span>
-            </div> -->
-            <div class="hero-stat-sep"></div>
-            <div class="hero-stat-item">
-              <span class="hero-stat-num">MCA</span>
-              <span class="hero-stat-label">RIET Jaipur</span>
-            </div>
-            <div class="hero-stat-sep"></div>
-            <!-- <div class="hero-stat-item">
-              <span class="hero-stat-num">2</span>
-              <span class="hero-stat-label">Internships</span>
-            </div> -->
-            <div class="hero-stat-sep"></div>
-            <div class="hero-stat-item">
-              <span class="hero-stat-num">9 Mo</span>
-              <span class="hero-stat-label">Tech Experience</span>
-            </div>
+          <div class="hero-meta">
+            <a href="https://github.com/ayanshorger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ayan-shorger/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:ayanshorger@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <span class="hero-meta-sep"></span>
+            <span class="hero-meta-text"><i class="fas fa-location-dot"></i> Rajasthan, India</span>
           </div>
+        </div>
+
+        <!-- Code editor card -->
+        <div class="editor" aria-label="Ayan's profile written as Python code">
+          <div class="editor-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="editor-tab"><i class="fab fa-python"></i> ayan.py</span>
+            <span class="editor-lang">Python 3</span>
+          </div>
+<pre class="editor-code"><code><span class="ln">1</span><span class="k">class</span> <span class="cl">Ayan</span>(<span class="cl">Developer</span>):
+<span class="ln">2</span>    <span class="c"># Full Stack Python Developer — Rajasthan, IN</span>
+<span class="ln">3</span>    role    = <span class="s">"Internal Tools &amp; Automation Dev"</span>
+<span class="ln">4</span>    company = <span class="s">"Golden Birds Mining"</span>
+<span class="ln">5</span>    stack   = [<span class="s">"Django"</span>, <span class="s">"Flask"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"React"</span>]
+<span class="ln">6</span>    loves   = [<span class="s">"automation"</span>, <span class="s">"clean APIs"</span>, <span class="s">"AI"</span>]
+<span class="ln">7</span>    studying = <span class="s">"MCA @ RIET Jaipur"</span>
+<span class="ln">8</span>
+<span class="ln">9</span>    <span class="k">def</span> <span class="fn">hire</span>(<span class="self">self</span>):
+<span class="ln">10</span>        <span class="k">return</span> <span class="s">"ayanshorger@gmail.com"</span>  <span class="c"># ✓ open</span><span class="caret"></span></code></pre>
+          <div class="editor-status">
+            <span><i class="fas fa-code-branch"></i> main</span>
+            <span><i class="fas fa-circle-check"></i> 0 problems</span>
+            <span class="push">UTF-8</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech marquee -->
+      <div class="marquee" aria-label="Technologies I use">
+        <div class="marquee-track">
+          <span><i class="fab fa-python"></i> Python</span><span><i class="fas fa-leaf"></i> Django</span><span><i class="fas fa-flask"></i> Flask</span><span><i class="fas fa-bolt"></i> FastAPI</span><span><i class="fas fa-database"></i> PostgreSQL</span><span><i class="fab fa-react"></i> React</span><span><i class="fab fa-js"></i> JavaScript</span><span><i class="fas fa-wand-magic-sparkles"></i> Gemini API</span><span><i class="fas fa-eye"></i> OpenCV</span><span><i class="fas fa-brain"></i> scikit-learn</span><span><i class="fab fa-git-alt"></i> Git</span><span><i class="fas fa-server"></i> REST APIs</span>
+          <span aria-hidden="true"><i class="fab fa-python"></i> Python</span><span aria-hidden="true"><i class="fas fa-leaf"></i> Django</span><span aria-hidden="true"><i class="fas fa-flask"></i> Flask</span><span aria-hidden="true"><i class="fas fa-bolt"></i> FastAPI</span><span aria-hidden="true"><i class="fas fa-database"></i> PostgreSQL</span><span aria-hidden="true"><i class="fab fa-react"></i> React</span><span aria-hidden="true"><i class="fab fa-js"></i> JavaScript</span><span aria-hidden="true"><i class="fas fa-wand-magic-sparkles"></i> Gemini API</span><span aria-hidden="true"><i class="fas fa-eye"></i> OpenCV</span><span aria-hidden="true"><i class="fas fa-brain"></i> scikit-learn</span><span aria-hidden="true"><i class="fab fa-git-alt"></i> Git</span><span aria-hidden="true"><i class="fas fa-server"></i> REST APIs</span>
         </div>
       </div>
     </section>
 
-    <!-- About Me Section -->
-    <section class="about-section" id="about">
+    <!-- ================= ABOUT (BENTO) ================= -->
+    <section class="section" id="about">
       <div class="container">
-        <div class="about-grid">
-          <div class="about-image-wrapper">
-            <div class="about-image-card">
-              <img
-                src="assets/images/ayanimg.jpeg"
-                alt="Ayan Shorger"
-                class="about-img"
-                onerror="this.src='assets/images/ayanimg2.jpeg'"
-              />
-            </div>
-          </div>
-          <div class="about-content">
-            <h2 class="about-heading">ABOUT ME</h2>
-            <div class="about-role-line">
-              <span class="role-author">Ayan Shorger</span>
-              <span class="role-sep">&ndash;</span>
-              <span class="role-highlight">MCA Student &amp; Full Stack Python Developer</span>
-            </div>
-            <div class="about-text">
-              <p>
-                Hello! I am <strong>Ayan Shorger</strong>, currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at <strong>RIET College, Jaipur</strong> (Rajasthan Institute of Engineering &amp; Technology). I completed my Bachelor of Computer Applications (BCA) from <strong>RNT PG College, Kapasan</strong> (MLSU Udaipur) graduating with an outstanding <strong>8.67 CGPA</strong>.
-              </p>
-              <p>
-                Currently, I am gaining hands-on industry experience as a <strong>Internal Tool & Automation Tool Developer at Golden Birds Mining Pvt. Ltd.</strong> Prior to this, I served as a <strong>Technical Assistant for 9 months at Deeksha International School, Kapasan</strong>, managing IT infrastructure and digital systems.
-              </p>
-              <p>
-                My core strength lies in combining backend architectures (<strong>Python, Django, Flask, PostgreSQL, FastAPI </strong>) with reactive frontends (<strong>React.js, JavaScript, HTML5/CSS3</strong>). From building AI healthcare platforms to machine learning classifiers, I build robust, dependable, and production-ready systems.
-              </p>
-              <div class="about-quote">
-                &ldquo;If I cannot be the sun that shines on the earth, I can still light up my star.&rdquo;
-              </div>
-            </div>
-            <div class="social-pills-row">
-              <!-- <a href="https://github.com/Ayan-Shorger" target="_blank" class="social-pill" title="Coding Profiles">
-                <i class="fas fa-code"></i>
-              </a> -->
-              <a href="https://github.com/ayanshorger" target="_blank" class="social-pill" title="GitHub">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/ayan-shorger" target="_blank" class="social-pill" title="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-              </a>
-              <a href="https://wa.me/918000504443" target="_blank" rel="noopener noreferrer" class="social-pill" title="WhatsApp">
-                <i class="fab fa-whatsapp"></i>
-              </a>
-              <a href="tel:+918000504443" class="social-pill" title="Phone">
-                <i class="fas fa-phone"></i>
-              </a>
-              <a href="mailto:ayanshorger@gmail.com" class="social-pill" title="Email">
-                <i class="fas fa-envelope"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">01</span> About</span>
+          <h2 class="section-title">Developer first. <em class="serif">Problem-solver</em> always.</h2>
+        </header>
 
-    <!-- Technical Skills Section (4-Card Structure as per User Reference Image) -->
-    <section class="skills-section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Technical Skills</h2>
-          <p class="section-subtitle">Categorized proficiencies across programming, frameworks, databases &amp; core concepts</p>
-        </div>
-        <div class="technical-skills-grid">
-          <!-- Card 1: Programming Languages -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <i class="fas fa-code"></i>
-              </div>
-              <h3 class="skill-cat-title">Programming Languages</h3>
-            </div>
-            <div class="skill-pills-stack">
-                <span class="skill-chip"><i class="fab fa-python"></i> Python</span>
-              <span class="skill-chip"><i class="fab fa-java"></i> Java</span>
-              <!-- <span class="skill-chip"><i class="fab fa-js-square"></i> JavaScript</span> -->
-              
-              <span class="skill-chip"><span class="tag-dot"></span> C</span>
-              <span class="skill-chip"><span class="tag-dot"></span> C++</span>
-              <!-- <span class="skill-chip"><i class="fas fa-database"></i> SQL</span> -->
-            </div>
-          </div>
+        <div class="bento">
+          <figure class="tile tile-photo reveal">
+            <img src="assets/images/opt/ayanimg.jpg" alt="Portrait of Ayan Shorger" width="900" height="900" loading="lazy" />
+            <figcaption><strong>Ayan Shorger</strong><span>Full Stack Python Developer</span></figcaption>
+          </figure>
 
-          <!-- Card 2: Frameworks & Web Tech (Including React.js, Django, etc.) -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <i class="fas fa-layer-group"></i>
-              </div>
-              <h3 class="skill-cat-title">Frameworks &amp; Web Tech</h3>
-            </div>
-            <div class="skill-pills-stack">
-              <span class="skill-chip"><i class="fab fa-react"></i> React.js</span>
-              <span class="skill-chip"><i class="fas fa-leaf"></i> Django</span>
-              <span class="skill-chip"><i class="fas fa-flask"></i> Flask</span>
-              <span class="skill-chip"><i class="fab fa-html5"></i> HTML5</span>
-              <span class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</span>
-              <!-- <span class="skill-chip"><i class="fas fa-chart-line"></i> Streamlit</span>
-              <span class="skill-chip"><i class="fas fa-brain"></i> scikit-learn</span> -->
-            </div>
-          </div>
-
-          <!-- Card 3: Databases & Tools (Including PostgreSQL, Excel, etc.) -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <i class="fas fa-database"></i>
-              </div>
-              <h3 class="skill-cat-title">Databases &amp; Tools</h3>
-            </div>
-            <div class="skill-pills-stack">
-              <span class="skill-chip"><i class="fas fa-server"></i> PostgreSQL</span>
-              <span class="skill-chip"><i class="fas fa-database"></i> MySQL</span>
-              <span class="skill-chip"><i class="fas fa-file-excel"></i> MS Excel</span>
-              <span class="skill-chip"><i class="fab fa-git-alt"></i> Git</span>
-              <span class="skill-chip"><i class="fab fa-github"></i> GitHub</span>
-              <!-- <span class="skill-chip"><i class="fas fa-laptop-code"></i> VS Code</span> -->
-              <span class="skill-chip"><i class="fas fa-paper-plane"></i> Figma</span>
-              <span class="skill-chip"><i class="fas fa-paper-plane"></i> Canva</span>
-            </div>
-          </div>
-
-          <!-- Card 4: Core Concepts -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <i class="fas fa-project-diagram"></i>
-              </div>
-              <h3 class="skill-cat-title">Core Concepts</h3>
-            </div>
-            <div class="skill-pills-stack">
-              <span class="skill-chip"><i class="fas fa-sitemap"></i> Data Structures &amp; Algorithms</span>
-              <span class="skill-chip"><i class="fas fa-cubes"></i> OOP Principles</span>
-              <span class="skill-chip"><i class="fas fa-exchange-alt"></i> RESTful APIs</span>
-              <!-- <span class="skill-chip"><i class="fas fa-robot"></i></span> -->
-              <span class="skill-chip"><i class="fas fa-network-wired"></i> MVT Architecture</span>
-              <span class="skill-chip"><i class="fas fa-bug"></i> Debugging &amp; Optimization</span>
-            </div>
-          </div>
-          <!-- Card 5: AI & Automation -->
-          <div class="skill-category-card">
-            <div class="skill-cat-header">
-              <div class="skill-cat-icon">
-                <i class="fas fa-project-diagram"></i>
-              </div>
-              <h3 class="skill-cat-title">AI & Automation </h3>
-            </div>
-            <div class="skill-pills-stack">
-                <span class="skill-chip"><i class="fas fa-robot"></i> Machine Learning</span>
-                <span class="skill-chip"><i class="fas fa-robot"></i> Claude</span>
-                <span class="skill-chip"><i class="fas fa-robot"></i> AI Integration</span>
-                <span class="skill-chip"><i class="fas fa-robot"></i> LLMs &amp; Prompt Engineering</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="projects-section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-subtitle">Real-world systems, AI platforms &amp; machine learning solutions</p>
-        </div>
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <div class="project-card">
-            <div>
-              <div class="project-top">
-                <span class="project-badge-pill">PYTHON &bull; DJANGO &bull; GEMINI AI</span>
-                <a href="https://github.com/ayanshorger/CanFighter.git" target="_blank" class="project-link-icon" title="View on GitHub">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-              <h3 class="project-name">CanFighter AI Platform</h3>
-              <p class="project-desc">
-                An AI-driven healthcare and wellness engine that integrates Google Gemini AI to analyze patient conditions and generate customized daily nutritional regimens, lifestyle plans, and routine assistance.
-              </p>
-            </div>
-            <div class="project-tags-row">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Django</span>
-              <span class="tech-tag">Gemini AI</span>
-              <span class="tech-tag">REST API</span>
-              <span class="tech-tag">PostgreSQL</span>
-            </div>
-          </div>
-
-          <!-- Project 2 -->
-          <div class="project-card">
-            <div>
-              <div class="project-top">
-                <span class="project-badge-pill">PYTHON &bull; ML &bull; SCIKIT-LEARN</span>
-                <a href="https://github.com/ayanshorger/Spam-Mail-Detection.git" target="_blank" class="project-link-icon" title="View on GitHub">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-              <h3 class="project-name">Spam Mail Detection System</h3>
-              <p class="project-desc">
-                Machine learning web application engineered with scikit-learn and Streamlit to accurately classify messages as spam or legitimate. Implements CountVectorizer for NLP text extraction and probabilistic modeling.
-              </p>
-            </div>
-            <div class="project-tags-row">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Streamlit</span>
-              <span class="tech-tag">scikit-learn</span>
-              <span class="tech-tag">NLP</span>
-              <span class="tech-tag">Classification</span>
-            </div>
-          </div>
-
-          <!-- Project 3 -->
-          <div class="project-card">
-            <div>
-              <div class="project-top">
-                <span class="project-badge-pill">FLASK &bull; DATASET &bull; JS</span>
-                <a href="https://github.com/Ayan-Shorger" target="_blank" class="project-link-icon" title="View on GitHub">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-              <h3 class="project-name">RNT College Enquiry Chatbot</h3>
-              <p class="project-desc">
-                Interactive automated conversational assistant developed for RNT PG College enquiries. Provides 24/7 real-time answers regarding admissions, course syllabi, fee schedules, and administrative FAQs.
-              </p>
-            </div>
-            <div class="project-tags-row">
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">JSON Dataset</span>
-              <span class="tech-tag">Chatbot</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Separate Experience Section -->
-    <section class="experience-section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Experience</h2>
-          <p class="section-subtitle">Industry roles &amp; technical experience</p>
-        </div>
-        <div class="timeline-wrapper">
-          <!-- Experience Item 1: CodeAlpha -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date">Present</span>
-              <h3 class="timeline-role">
-                Internal Tools & Automation Developer
-                <span class="timeline-tag-highlight">Ongoing</span>
-              </h3>
-              <p class="timeline-org">Golden Birds Mining Pvt Ltd &bull; Full-time</p>
-              <ul class="timeline-bullets">
-                <li>I build internal software and automation tools that simplify company work and reduce manual tasks.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- <!-- Experience Item 2: Codee Technologies -->
-          <!-- <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date">Present &bull; Virtual Internship</span>
-              <h3 class="timeline-role">
-                Python Developer Intern
-                <span class="timeline-tag-highlight">Ongoing</span>
-              </h3>
-              <p class="timeline-org">Codee Technologies</p>
-              <ul class="timeline-bullets">
-                <li>Building server-side application logic, backend services, and automated scripting pipelines using Python.</li>
-                <li>Working with Python web frameworks (Django / Flask) to build scalable, secure endpoints and data processors.</li>
-                <li>Debugging application workflows, optimizing database queries, and participating in team code development.</li>
-              </ul>
-            </div>
-          </div> --> 
-
-          <!-- Experience Item 3: Deeksha International School -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date">9 Months Experience &bull; Completed</span>
-              <h3 class="timeline-role">
-                Technical Assistant
-                <span class="timeline-tag-highlight" style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.4); color: #38bdf8;">9 Months</span>
-              </h3>
-              <p class="timeline-org">Deeksha International School, Kapasan</p>
-              <ul class="timeline-bullets">
-                <li>Managed and maintained complete computer lab infrastructure, operating systems, and local area network connectivity.</li>
-                <li>Provided comprehensive technical assistance, troubleshooting, and software support to faculty, administrative staff, and students.</li>
-                <li>Oversaw institutional digital records, school administrative portals, and technological equipment maintenance.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Separate Education Section -->
-    <section class="education-section" id="education">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Education</h2>
-          <p class="section-subtitle">Academic qualifications and educational milestones</p>
-        </div>
-        <div class="timeline-wrapper">
-          <!-- Education Item 1: MCA -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date">2026 &ndash; Pursuing</span>
-              <h3 class="timeline-role">
-                Master of Computer Applications (MCA)
-                <span class="timeline-tag-highlight">Current Degree</span>
-              </h3>
-              <p class="timeline-org">RIET College, Jaipur &bull; Rajasthan Institute of Engineering &amp; Technology</p>
-              <ul class="timeline-bullets">
-                <li>Deepening advanced software engineering, cloud computing, and advanced algorithm design.</li>
-                <li>Focusing on enterprise application frameworks, distributed computing, and artificial intelligence.</li>
-                <li>Engaging in tech seminars, coding competitions, and postgraduate development labs.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Education Item 2: BCA -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date"> 2024 | Completed</span>
-              <h3 class="timeline-role">
-                Bachelor of Computer Applications (BCA)
-                <span class="timeline-tag-highlight" style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.4); color: #38bdf8;">8.67 CGPA</span>
-              </h3>
-              <p class="timeline-org">RNT PG College, Kapasan &bull; Mohanlal Sukhadia University (MLSU), Udaipur</p>
-              <ul class="timeline-bullets">
-                <li>Graduated with an outstanding academic record of <strong>8.67 CGPA</strong>.</li>
-                <li>Comprehensive study of Data Structures, OOP in C++, Relational Databases (DBMS/SQL), and Full-Stack Web Development.</li>
-                <li>Consistently ranked among the top performers in the computer applications department.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Education Item 3: Schooling -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <span class="timeline-date">2023 | Completed</span>
-              <h3 class="timeline-role">Senior Secondary &amp; Secondary Education</h3>
-              <p class="timeline-org">PM Shri Govt S. S. School, Kapasan &bull; RBSE Board</p>
-              <ul class="timeline-bullets">
-                <li>Completed Secondary with <strong>86%</strong> and Senior Secondary with <strong>73%</strong>.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Highlights Section -->
-    <section class="highlights-section" id="highlights">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Highlights</h2>
-          <p class="section-subtitle">Moments, verified certifications &amp; key achievements</p>
-        </div>
-        <div class="highlights-grid">
-          <!-- Highlight Card 1 -->
-          <div class="highlight-card">
-            <div class="highlight-media">
-              <img src="assets/images/he1.jpeg" alt="College Toper Award" class="highlight-img" />
-              <div class="highlight-overlay">
-                <h4 class="highlight-title">College Toper Award - RNT PG College </h4>
-                <p class="highlight-sub">BCA - 8.67 CGPA</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Highlight Card 2 -->
-          <div class="highlight-card">
-            <div class="highlight-media">
-              <img src="assets/images/he2.jpeg" alt="Speech At RNT College" class="highlight-img"/>
-              <div class="highlight-overlay">
-                <h4 class="highlight-title">Best Speec At College</h4>
-                <p class="highlight-sub"></p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Highlight Card 3 -->
-          <div class="highlight-card">
-            <div class="highlight-media">
-              <img src="assets/images/he3.jpeg" alt="SIH 2026" class="highlight-img" />
-              <div class="highlight-overlay">
-                <h4 class="highlight-title">Partisipated In SIH 2026 </h4>
-                <p class="highlight-sub">Build e-DMS | ProblamID : SIH26190 </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Highlight Card 3 -->
-          <div class="highlight-card">
-            <div class="highlight-media">
-              <img src="assets/images/he5.jpeg" alt="SIH 2026" class="highlight-img" />
-              <div class="highlight-overlay">
-                <h4 class="highlight-title">Best Coder Award At RNT PG College </h4>
-                <p class="highlight-sub"></p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        
-
-        <div class="highlights-actions">
-          <button class="btn-view-more" id="view-more-btn">
-            <span>VIEW MORE</span>
-            <i class="fas fa-chevron-down"></i>
-          </button>
-        </div>
-
-        <!-- Expanded Drawer with Certifications Details -->
-        <div class="highlights-expanded" id="highlights-expanded">
-          <div class="expanded-certs-grid">
-            <div class="cert-item-card">
-              <span class="cert-badge">VERIFIED CREDENTIAL</span>
-              <h4 class="cert-name">Advanced Python Programming</h4>
-              <p class="cert-issuer">Python Institute &bull; Issued 2023</p>
-              <a href="https://drive.google.com/file/d/1XBbDQRykeIWlQCxsax9GXZZfCGG4Gqsq/view?usp=drive_link" target="_blank" class="cert-link">
-                <i class="fas fa-external-link-alt"></i> View Certificate Online
-              </a>
-            </div>
-
-            <div class="cert-item-card">
-              <span class="cert-badge">STATE CERTIFICATION</span>
-              <h4 class="cert-name">RS-CIT (Information Technology)</h4>
-              <p class="cert-issuer">Vardhman Mahaveer Open University (VMOU) &bull; Score: 61%</p>
-              <span class="cert-link"><i class="fas fa-check-circle"></i> Completed</span>
-            </div>
-
-            <div class="cert-item-card">
-              <span class="cert-badge">ACADEMIC EXCELLENCE</span>
-              <h4 class="cert-name">BCA 8.67 CGPA Honors</h4>
-              <p class="cert-issuer">Mohanlal Sukhadia University, Udaipur</p>
-              <span class="cert-link"><i class="fas fa-award"></i> Distinction Graduate</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-subtitle">Let's discuss development opportunities, projects, or collaborations</p>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-info-col">
-            <p class="contact-text-desc">
-              I am open to full-time developer opportunities, technical internships, and innovative projects. Feel free to connect directly via phone, email, or WhatsApp.
+          <div class="tile tile-intro reveal">
+            <p class="tile-label">// who I am</p>
+            <p class="intro-text">
+              I'm from Kapasan, Rajasthan. I enjoy the moment a slow, manual process becomes a tool
+              people rely on every day — that's my job at <strong>Golden Birds Mining</strong>.
             </p>
-            <div class="contact-cards-stack">
-              <a href="tel:+918000504443" class="contact-item-card">
-                <div class="contact-item-icon">
-                  <i class="fas fa-phone"></i>
-                </div>
-                <div>
-                  <div class="contact-item-label">Phone</div>
-                  <div class="contact-item-val">+91 8000504443</div>
-                </div>
-              </a>
+            <p class="intro-text">
+              Outside work I ship side projects — from a college ERP to a gesture-controlled 3D interface — and compete in
+              hackathons. I'm looking for a team where I can own backend &amp; automation work and keep learning from great engineers.
+            </p>
+          </div>
 
-              <a href="mailto:ayanshorger@gmail.com" class="contact-item-card">
-                <div class="contact-item-icon">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <div>
-                  <div class="contact-item-label">Email</div>
-                  <div class="contact-item-val">ayanshorger@gmail.com</div>
-                </div>
-              </a>
+          <div class="tile tile-now reveal">
+            <p class="tile-label"><span class="status-dot"></span> currently</p>
+            <h3>Internal Tools &amp; Automation Developer</h3>
+            <p class="muted">Golden Birds Mining Pvt. Ltd. · Full-time</p>
+          </div>
 
-              <a href="https://wa.me/918000504443" target="_blank" rel="noopener noreferrer" class="contact-item-card">
-                <div class="contact-item-icon">
-                  <i class="fab fa-whatsapp"></i>
-                </div>
-                <div>
-                  <div class="contact-item-label">WhatsApp</div>
-                  <div class="contact-item-val">+91 8000504443</div>
-                </div>
-              </a>
+          <div class="tile tile-stat reveal">
+            <p class="tile-label">// BCA result</p>
+            <span class="big-num">8.67</span>
+            <p class="muted">CGPA · College Topper &amp; MLSU Merit Medal</p>
+          </div>
 
-              <div class="contact-item-card">
-                <div class="contact-item-icon">
-                  <i class="fas fa-map-marker-alt"></i>
-                </div>
-                <div>
-                  <div class="contact-item-label">Location</div>
-                  <div class="contact-item-val">Jaipur / Kapasan, Rajasthan</div>
+          <div class="tile tile-edu reveal">
+            <p class="tile-label">// education</p>
+            <ul class="edu-mini">
+              <li><strong>MCA</strong><span>RIET, Jaipur · 2026 – now</span></li>
+              <li><strong>BCA</strong><span>RNT PG College (MLSU) · 2024 – 26</span></li>
+            </ul>
+          </div>
+
+          <div class="tile tile-time reveal">
+            <p class="tile-label">// local time</p>
+            <span class="clock" id="clock">--:--</span>
+            <p class="muted">India · IST (UTC+5:30)</p>
+          </div>
+
+          <a class="tile tile-github reveal" id="gh-tile" href="https://github.com/ayanshorger" target="_blank" rel="noopener">
+            <span class="gh-icon"><i class="fab fa-github"></i></span>
+            <div class="gh-main">
+              <p class="tile-label">// latest on GitHub <span class="gh-live">live</span></p>
+              <p class="gh-line"><span class="gh-prompt">$</span> git log -1 <span id="gh-repo">ayanshorger</span></p>
+              <p class="muted" id="gh-meta">Fetching recent activity…</p>
+            </div>
+            <span class="gh-stat"><strong id="gh-count">—</strong><small>public repos</small></span>
+            <i class="fas fa-arrow-up-right-from-square gh-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section section-tight" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">02</span> What I do</span>
+          <h2 class="section-title">Three ways I add value to a team.</h2>
+        </header>
+
+        <ol class="services">
+          <li class="service reveal">
+            <span class="service-num">01</span>
+            <div class="service-main">
+              <h3>Internal tools &amp; automation</h3>
+              <p>Replace spreadsheets, paperwork and repetitive steps with reliable Python tools and dashboards that teams use every day.</p>
+            </div>
+            <div class="service-tags"><span>Python</span><span>Django</span><span>Excel / CSV</span><span>PostgreSQL</span></div>
+          </li>
+          <li class="service reveal">
+            <span class="service-num">02</span>
+            <div class="service-main">
+              <h3>Full-stack web applications</h3>
+              <p>Secure, role-based web apps — ERP modules, e-commerce, portals — with clean backends, REST APIs and responsive UIs.</p>
+            </div>
+            <div class="service-tags"><span>Django</span><span>Flask</span><span>FastAPI</span><span>React</span></div>
+          </li>
+          <li class="service reveal">
+            <span class="service-num">03</span>
+            <div class="service-main">
+              <h3>AI-powered features</h3>
+              <p>Practical AI inside real products: LLM-generated plans and answers, assistants, classification and computer vision.</p>
+            </div>
+            <div class="service-tags"><span>Gemini API</span><span>LLMs</span><span>scikit-learn</span><span>OpenCV</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">03</span> Selected work</span>
+          <h2 class="section-title">Case studies — <em class="serif">problem, build, result.</em></h2>
+        </header>
+
+        <div class="cases">
+
+          <!-- 01 CanFighter -->
+          <article class="case reveal">
+            <div class="case-visual">
+              <div class="browser">
+                <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">canfighter · AI cancer care</span></div>
+                <img src="assets/images/opt/canfighter.jpg" alt="CanFighter AI Cancer Care sign-in screen" width="1200" height="571" loading="lazy" />
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-top">
+                <span class="case-num">01</span>
+                <span class="pill pill-gold"><i class="fas fa-laptop-code"></i> Hackathon project · Google Lakhcity 2026</span>
+              </div>
+              <h3 class="case-title">CanFighter</h3>
+              <p class="case-sub">AI cancer-care platform powered by Google Gemini</p>
+              <dl class="case-steps">
+                <div><dt>Problem</dt><dd>Patients and families usually get generic diet and lifestyle advice that ignores their specific condition.</dd></div>
+                <div><dt>Build</dt><dd>Django app where users describe their condition and the <strong>Gemini API</strong> generates a personalised nutrition, lifestyle and daily-routine plan — REST APIs on PostgreSQL.</dd></div>
+                <div><dt>Result</dt><dd>A working AI product built during the <strong>Google Lakhcity Hackathon 2026</strong>, where I took part as a participant.</dd></div>
+              </dl>
+              <div class="case-foot">
+                <div class="tags"><span>Python</span><span>Django</span><span>Gemini API</span><span>REST</span><span>PostgreSQL</span></div>
+                <a href="https://github.com/ayanshorger/CanFighter" target="_blank" rel="noopener" class="case-link">Code <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 ERP -->
+          <article class="case reveal">
+            <div class="case-visual">
+              <div class="browser">
+                <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">rnt-college · ERP dashboard</span></div>
+                <div class="erp-mock" aria-hidden="true">
+                  <aside class="erp-side">
+                    <img src="assets/images/rntlogoimg.png" alt="" width="40" height="40" />
+                    <i class="fas fa-gauge active"></i><i class="fas fa-users"></i><i class="fas fa-book"></i><i class="fas fa-calendar-check"></i><i class="fas fa-file-invoice"></i>
+                  </aside>
+                  <div class="erp-main">
+                    <div class="erp-head"><strong>RNT College</strong><span>Management System</span></div>
+                    <div class="erp-roles"><span><i class="fas fa-user-shield"></i> Admin</span><span><i class="fas fa-chalkboard-user"></i> Faculty</span><span><i class="fas fa-user-graduate"></i> Student</span></div>
+                    <div class="erp-cards"><i></i><i></i><i></i></div>
+                    <div class="erp-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
                 </div>
               </div>
             </div>
+            <div class="case-body">
+              <div class="case-top">
+                <span class="case-num">02</span>
+                <span class="pill"><i class="fas fa-building-columns"></i> Built for RNT PG College</span>
+              </div>
+              <h3 class="case-title">RNT College ERP</h3>
+              <p class="case-sub">Complete college management system in Django</p>
+              <dl class="case-steps">
+                <div><dt>Problem</dt><dd>College administration was spread across paperwork and separate tools, with no single source of truth.</dd></div>
+                <div><dt>Build</dt><dd>A full ERP with a clean <strong>role-based architecture</strong> — each type of user gets their own access and workflows — on a relational database with secure auth.</dd></div>
+                <div><dt>Result</dt><dd>One central web platform for RNT PG College, Kapasan's day-to-day administration.</dd></div>
+              </dl>
+              <div class="case-foot">
+                <div class="tags"><span>Python</span><span>Django</span><span>RBAC</span><span>SQL</span><span>JS</span></div>
+                <span class="case-link muted-link"><i class="fas fa-code-branch"></i> Code coming soon · demo on request</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 BuyZone -->
+          <article class="case reveal">
+            <div class="case-visual">
+              <div class="browser">
+                <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">buyzone · storefront</span></div>
+                <img src="assets/images/opt/buyzone.jpg" alt="BuyZone storefront with departments and Deals of the Day" width="1200" height="508" loading="lazy" style="object-position:left top" />
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-top"><span class="case-num">03</span><span class="pill"><i class="fas fa-cart-shopping"></i> Full-stack</span></div>
+              <h3 class="case-title">BuyZone</h3>
+              <p class="case-sub">End-to-end e-commerce platform in Django</p>
+              <dl class="case-steps">
+                <div><dt>Problem</dt><dd>Build the full shopping journey — browse, cart, checkout, delivery tracking — with real business rules, not just a product grid.</dd></div>
+                <div><dt>Build</dt><dd>Modular Django apps: multi-filter search, wishlist, promo coupons, 3-step checkout with simulated UPI / card / COD, stock management, 5-stage order tracker, GST invoices, admin panel.</dd></div>
+                <div><dt>Result</dt><dd>Complete purchase flow works end to end, covered by <strong>automated tests</strong> for search, cart, coupons, ordering and cancellation.</dd></div>
+              </dl>
+              <div class="case-foot">
+                <div class="tags"><span>Python</span><span>Django</span><span>SQLite</span><span>JavaScript</span></div>
+                <a href="https://github.com/ayanshorger/buyzone-ecommerce" target="_blank" rel="noopener" class="case-link">Code <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 JARVIS -->
+          <article class="case reveal">
+            <div class="case-visual">
+              <div class="browser">
+                <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">jarvis · holographic interface</span></div>
+                <img src="assets/images/opt/jarvis.jpg" alt="JARVIS 3D interface controlled with hand gestures" width="1200" height="675" loading="lazy" />
+              </div>
+            </div>
+            <div class="case-body">
+              <div class="case-top"><span class="case-num">04</span><span class="pill"><i class="fas fa-hand"></i> Computer vision</span></div>
+              <h3 class="case-title">JARVIS</h3>
+              <p class="case-sub">Hand-gesture controlled 3D holographic interface</p>
+              <dl class="case-steps">
+                <div><dt>Problem</dt><dd>Control 3D objects naturally with bare hands using only an ordinary webcam — smoothly, without jitter or lag.</dd></div>
+                <div><dt>Build</dt><dd>MediaPipe tracking of 21 landmarks per hand, a gesture state machine with One-Euro / EMA smoothing, multi-threaded camera pipeline, OpenGL renderer with a live HUD.</dd></div>
+                <div><dt>Result</dt><dd>Real-time zoom, move, rotate and scale of four 3D objects; <strong>19/19 automated tests</strong> passing; packaged as a Windows <code>.exe</code>.</dd></div>
+              </dl>
+              <div class="case-foot">
+                <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>OpenGL</span></div>
+                <a href="https://github.com/ayanshorger/fingergesture-computer-vision" target="_blank" rel="noopener" class="case-link">Code <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-work reveal">
+          <a href="https://github.com/ayanshorger?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-github"></i> More on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">04</span> Experience</span>
+          <h2 class="section-title">Where I've worked.</h2>
+        </header>
+
+        <ol class="jobs">
+          <li class="job reveal">
+            <div class="job-when"><span class="badge badge-live"><span class="status-dot"></span> Present</span></div>
+            <div class="job-body">
+              <h3>Internal Tools &amp; Automation Developer</h3>
+              <p class="job-org">Golden Birds Mining Pvt. Ltd. · Full-time</p>
+              <ul>
+                <li>Design and build internal software and automation tools that simplify company workflows.</li>
+                <li>Replace repetitive manual tasks with reliable, Python-based automated processes.</li>
+              </ul>
+              <div class="tags"><span>Python</span><span>Automation</span><span>Internal tools</span></div>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="job-when"><span class="badge">9 months</span></div>
+            <div class="job-body">
+              <h3>Technical Assistant</h3>
+              <p class="job-org">Deeksha International School, Kapasan</p>
+              <ul>
+                <li>Managed and maintained the computer lab, operating systems and LAN connectivity.</li>
+                <li>Provided troubleshooting and software support to faculty, admin staff and students.</li>
+                <li>Oversaw institutional digital records, school portals and IT equipment maintenance.</li>
+              </ul>
+              <div class="tags"><span>IT support</span><span>Networking</span><span>Systems</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">05</span> Stack</span>
+          <h2 class="section-title">Tools I build with.</h2>
+        </header>
+
+        <div class="stack-grid">
+          <div class="stack-col reveal">
+            <h3><i class="fas fa-folder-open"></i> backend/</h3>
+            <ul><li class="core">Python</li><li class="core">Django</li><li class="core">Flask</li><li>FastAPI</li><li class="core">REST APIs</li><li>Role-based auth</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3><i class="fas fa-folder-open"></i> frontend/</h3>
+            <ul><li class="core">JavaScript</li><li>React.js</li><li>HTML5</li><li>CSS3</li><li>Streamlit</li><li>Figma</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3><i class="fas fa-folder-open"></i> data/</h3>
+            <ul><li class="core">PostgreSQL</li><li>MySQL</li><li>SQLite</li><li class="core">SQL</li><li>Excel / CSV</li><li>Git &amp; GitHub</li></ul>
+          </div>
+          <div class="stack-col reveal">
+            <h3><i class="fas fa-folder-open"></i> ai_ml/</h3>
+            <ul><li class="core">Gemini API</li><li>LLMs &amp; prompting</li><li>Claude</li><li>scikit-learn</li><li>OpenCV</li><li>MediaPipe</li></ul>
+          </div>
+        </div>
+        <p class="stack-note reveal"><span class="core-dot"></span> = used daily &nbsp;·&nbsp; Also: Java, C, C++, DSA, OOP, MVT/MVC, automated testing</p>
+      </div>
+    </section>
+
+    <!-- ================= RECOGNITION ================= -->
+    <section class="section" id="recognition">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-num">06</span> Recognition</span>
+          <h2 class="section-title">Awards &amp; hackathon participation.</h2>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery-item gi-wide reveal" data-full="assets/images/he3.jpeg">
+            <img src="assets/images/opt/he3.jpg" alt="Smart India Hackathon 2026 team" loading="lazy" />
+            <figcaption><strong>Smart India Hackathon 2026</strong><span>Participant · built e-DMS (SIH26190)</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-full="assets/images/he4.jpeg">
+            <img src="assets/images/opt/he4.jpg" alt="BCA 4th semester topper announcement" loading="lazy" />
+            <figcaption><strong>BCA Sem-4 Topper</strong><span>SGPA 9.10 · 2024-25</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-full="assets/images/he1.jpeg">
+            <img src="assets/images/opt/he1.jpg" alt="College Topper Award ceremony" loading="lazy" />
+            <figcaption><strong>College Topper Award</strong><span>BCA · 8.67 CGPA</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-full="assets/images/he5.jpeg">
+            <img src="assets/images/opt/he5.jpg" alt="Best Coder Award" loading="lazy" />
+            <figcaption><strong>Best Coder Award</strong><span>RNT PG College</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-full="assets/images/he6.jpeg">
+            <img src="assets/images/opt/he6.jpg" alt="SIH 2026 internal hackathon at RIET Jaipur" loading="lazy" />
+            <figcaption><strong>SIH Internal Hackathon</strong><span>Participant · RIET Jaipur · 2026</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-full="assets/images/he2.jpeg">
+            <img src="assets/images/opt/he2.jpg" alt="Best Speech Award" loading="lazy" />
+            <figcaption><strong>Best Speech Award</strong><span>RNT PG College</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="certs">
+          <a class="cert reveal" href="https://drive.google.com/file/d/1XBbDQRykeIWlQCxsax9GXZZfCGG4Gqsq/view?usp=drive_link" target="_blank" rel="noopener">
+            <i class="fab fa-python"></i><div><strong>Advanced Python Programming</strong><span>Python Institute · 2023 · Verify ↗</span></div>
+          </a>
+          <div class="cert reveal"><i class="fas fa-medal"></i><div><strong>MLSU Merit Medal</strong><span>BCA College Topper · 8.67 CGPA</span></div></div>
+          <div class="cert reveal"><i class="fas fa-laptop-code"></i><div><strong>Google Lakhcity Hackathon</strong><span>Participant · built CanFighter · 2026</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="eyebrow"><span class="eyebrow-num">07</span> Contact</span>
+            <h2 class="contact-title">Let's build something <em class="serif">useful.</em></h2>
+            <p class="contact-lead">Open to full-time developer roles, internships and freelance work. I reply within 24 hours.</p>
+
+            <button class="email-copy" id="email-copy" type="button" data-email="ayanshorger@gmail.com">
+              <span>ayanshorger@gmail.com</span>
+              <i class="fas fa-copy" aria-hidden="true"></i>
+              <em class="copied" id="copied">Copied!</em>
+            </button>
+
+            <div class="contact-links">
+              <a href="https://wa.me/918000504443" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +91 80005 04443</a>
+              <a href="https://www.linkedin.com/in/ayan-shorger/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+              <a href="https://github.com/ayanshorger" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            </div>
           </div>
 
-          <form class="contact-form" id="contact-form" onsubmit="handleContactSubmit(event)">
-            <div class="form-group">
-              <label class="form-label" for="user-name">YOUR NAME</label>
-              <input type="text" id="user-name" class="form-input" placeholder="e.g. Ayan" required />
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="user-name">Name</label>
+                <input type="text" id="user-name" name="name" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="user-email">Email</label>
+                <input type="email" id="user-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+              </div>
             </div>
             <div class="form-group">
-              <label class="form-label" for="user-email">YOUR EMAIL</label>
-              <input type="email" id="user-email" class="form-input" placeholder="e.g. ayan@example.com" required />
+              <label for="user-subject">Subject</label>
+              <input type="text" id="user-subject" name="subject" placeholder="Job opportunity / Project collaboration" />
             </div>
             <div class="form-group">
-              <label class="form-label" for="user-subject">SUBJECT</label>
-              <input type="text" id="user-subject" class="form-input" placeholder="Job Opportunity / Project Collaboration" />
+              <label for="user-msg">Message</label>
+              <textarea id="user-msg" name="message" rows="5" placeholder="Tell me a little about the role or project…" required></textarea>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="user-msg">YOUR MESSAGE</label>
-              <textarea id="user-msg" class="form-textarea" placeholder="Write your message here..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
-              <i class="fas fa-paper-plane"></i> SEND MESSAGE
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button type="submit" class="btn btn-primary btn-block" id="form-submit">
+              <i class="fas fa-paper-plane"></i> <span>Send message</span>
             </button>
+            <p class="form-note" id="form-note" role="status" aria-live="polite">Goes straight to my inbox.</p>
           </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <div class="container">
-      <p class="footer-text">
-        &copy; 2026 Ayan Shorger. All rights reserved.
-      </p>
-      <p class="footer-sub">
-        Full Stack Python Developer &bull; MCA Scholar @ RIET College, Jaipur
-      </p>
+    <div class="container footer-inner">
+      <a href="#home" class="logo"><span class="logo-prompt">~/</span>ayan<span class="logo-cursor">_</span></a>
+      <p class="footer-text">Designed &amp; built by Ayan Shorger · © <span id="year">2026</span></p>
+      <div class="footer-socials">
+        <a href="https://github.com/ayanshorger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ayan-shorger/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:ayanshorger@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/918000504443" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script>
-    // Mobile navigation toggle
-    const navToggle = document.getElementById('nav-toggle');
-    const navMenu = document.getElementById('nav-menu');
-    const navLinks = document.querySelectorAll('.nav-link');
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('open');
-      });
-    }
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
 
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        if (navMenu) navMenu.classList.remove('open');
-      });
-    });
+  <!-- ================= COMMAND PALETTE ================= -->
+  <div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmdk-box">
+      <div class="cmdk-search">
+        <i class="fas fa-terminal"></i>
+        <input type="text" id="cmdk-input" placeholder="Type a command or search…" autocomplete="off" aria-label="Search commands" />
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="cmdk-list" id="cmdk-list" role="listbox"></ul>
+      <div class="cmdk-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> select</span><span><kbd>/</kbd> or <kbd>Ctrl K</kbd> open</span></div>
+    </div>
+  </div>
 
-    // Sticky header background on scroll
-    const header = document.getElementById('header');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 40) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
+  <!-- ================= CHATBOT ================= -->
+  <button class="chat-launcher" id="chat-launcher" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chat-window">
+    <span class="chat-launcher-icon"><i class="fas fa-terminal"></i></span>
+    <span class="chat-launcher-label">Ask about Ayan</span>
+  </button>
+  <div class="chat-window" id="chat-window" role="dialog" aria-label="Chat with Ayan's assistant" aria-hidden="true">
+    <div class="chat-header">
+      <div class="chat-avatar"><img src="assets/images/opt/ayanimg.jpg" alt="" /><span class="chat-online"></span></div>
+      <div class="chat-title">
+        <strong>Ask Ayan's assistant</strong>
+        <span>Usually answers instantly</span>
+      </div>
+      <button class="chat-icon-btn" id="chat-reset" aria-label="Restart chat" title="Restart chat"><i class="fas fa-rotate-right"></i></button>
+      <button class="chat-icon-btn" id="chat-close" aria-label="Close chat" title="Close"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="chat-body" id="chat-body" aria-live="polite"></div>
+    <div class="chat-chips" id="chat-chips"></div>
+    <form class="chat-input" id="chat-form" autocomplete="off">
+      <input type="text" id="chat-text" placeholder="Ask anything — e.g. “how can I contact him?”" aria-label="Your question" maxlength="300" />
+      <button type="submit" aria-label="Send"><i class="fas fa-arrow-up"></i></button>
+    </form>
+  </div>
 
-    // ScrollSpy active link tracking
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-      const scrollY = window.pageYOffset + 120;
-      sections.forEach(current => {
-        const sectionHeight = current.offsetHeight;
-        const sectionTop = current.offsetTop;
-        const sectionId = current.getAttribute('id');
-        const correspondingLink = document.querySelector(`.nav-link[href*="#${sectionId}"]`);
-        if (correspondingLink) {
-          if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-            navLinks.forEach(l => l.classList.remove('active'));
-            correspondingLink.classList.add('active');
-          }
-        }
-      });
-    });
-
-    // Rotating animated code badge tags
-    const rotatingTags = [
-      '< Ayan.com | Full-Stack & AI />',
-      '< Python & Django & Automation Tools Developer />',
-      '< MCA Student @ RIET Jaipur />',
-      '< Learning about AI/ML/>'
-    ];
-    let tagIndex = 0;
-    const tagElement = document.getElementById('rotating-tag');
-    if (tagElement) {
-      setInterval(() => {
-        tagIndex = (tagIndex + 1) % rotatingTags.length;
-        tagElement.style.opacity = '0';
-        tagElement.style.transform = 'translateY(-5px)';
-        tagElement.style.transition = 'opacity 0.25s ease, transform 0.25s ease';
-        setTimeout(() => {
-          tagElement.textContent = rotatingTags[tagIndex];
-          tagElement.style.opacity = '1';
-          tagElement.style.transform = 'translateY(0)';
-        }, 250);
-      }, 3200);
-    }
-
-    // Expandable highlights view more toggle
-    const viewMoreBtn = document.getElementById('view-more-btn');
-    const expandedDrawer = document.getElementById('highlights-expanded');
-    if (viewMoreBtn && expandedDrawer) {
-      viewMoreBtn.addEventListener('click', () => {
-        const isOpen = expandedDrawer.classList.toggle('open');
-        viewMoreBtn.classList.toggle('active', isOpen);
-        const btnText = viewMoreBtn.querySelector('span');
-        if (btnText) {
-          btnText.textContent = isOpen ? 'VIEW LESS' : 'VIEW MORE';
-        }
-      });
-    }
-
-    // Contact form submit handler
-    function handleContactSubmit(e) {
-      e.preventDefault();
-      alert('Thank you for reaching out, Ayan will get back to you shortly!');
-      e.target.reset();
-    }
-  </script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/chatbot.js"></script>
 </body>
 </html>
