@@ -304,6 +304,7 @@ kbd {
 .browser-bar .dots i { width: 9px; height: 9px; }
 .url { flex: 1; text-align: center; font: 500 .72rem/1 var(--mono); color: var(--text-3); padding: .38rem .6rem; background: #111317; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .browser > img { width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: top; transition: transform .7s var(--ease); }
+.browser > img.case-image-natural { aspect-ratio: auto; object-fit: contain; }
 .case:hover .browser > img { transform: scale(1.03); }
 
 .case-top { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem; margin-bottom: .9rem; }
@@ -322,26 +323,6 @@ kbd {
 .case-link i { font-size: .75rem; transition: transform .2s; }
 .case-link:hover i { transform: translate(2px, -2px); }
 .muted-link { color: var(--text-3); }
-
-/* ERP mock */
-.erp-mock { display: grid; grid-template-columns: 56px 1fr; aspect-ratio: 16 / 10; background: radial-gradient(ellipse at 80% 10%, rgba(75,139,190,.2), transparent 60%), #0f1116; }
-.erp-side { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; padding: .9rem 0; background: #14161b; border-right: 1px solid var(--border); color: var(--text-3); font-size: .9rem; }
-.erp-side img { width: 34px; height: 34px; border-radius: 8px; background: #fff; padding: 3px; object-fit: contain; }
-.erp-side .active { color: var(--yellow); }
-.erp-main { padding: 1.1rem 1.3rem; display: flex; flex-direction: column; gap: 1rem; }
-.erp-head strong { display: block; font: 600 1.15rem/1.2 var(--font-display); }
-.erp-head span { font: 500 .74rem/1 var(--mono); color: var(--yellow); }
-.erp-roles { display: flex; flex-wrap: wrap; gap: .4rem; }
-.erp-roles span { font-size: .74rem; padding: .32rem .6rem; border-radius: 7px; background: rgba(255,255,255,.05); border: 1px solid var(--border-strong); }
-.erp-roles i { color: var(--blue); margin-right: .25rem; }
-.erp-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
-.erp-cards i { height: 38px; border-radius: 8px; background: rgba(255,255,255,.04); border: 1px solid var(--border); }
-.erp-cards i:first-child { background: rgba(255,212,59,.12); border-color: var(--yellow-border); }
-.erp-bars { flex: 1; display: flex; align-items: flex-end; gap: .4rem; min-height: 50px; }
-.erp-bars i { flex: 1; border-radius: 4px 4px 1px 1px; background: linear-gradient(var(--blue), rgba(106,168,224,.25)); }
-.erp-bars i:nth-child(1) { height: 40%; } .erp-bars i:nth-child(2) { height: 65%; } .erp-bars i:nth-child(3) { height: 50%; }
-.erp-bars i:nth-child(4) { height: 90%; background: linear-gradient(var(--yellow), rgba(255,212,59,.25)); } .erp-bars i:nth-child(5) { height: 60%; }
-.erp-bars i:nth-child(6) { height: 75%; } .erp-bars i:nth-child(7) { height: 45%; }
 
 .more-work { display: flex; justify-content: center; margin-top: 2.5rem; }
 .project-btn {
@@ -373,7 +354,9 @@ kbd {
 .job { display: grid; grid-template-columns: 150px 1fr; gap: 1.5rem; padding: 1.8rem; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--border); transition: border-color .25s; }
 .job:hover { border-color: var(--border-strong); }
 .job-body h3 { font: 600 1.3rem/1.25 var(--font-display); letter-spacing: -.02em; }
-.job-org { color: var(--text-3); font-size: .92rem; margin: .25rem 0 1rem; }
+.job-org-row { display: flex; align-items: center; gap: .75rem; margin: .25rem 0 1rem; }
+.job-logo { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 8px; background: #fff; padding: 3px; object-fit: contain; }
+.job-org { color: var(--text-3); font-size: .92rem; margin: 0; }
 .job-body ul { display: grid; gap: .5rem; margin-bottom: 1.1rem; }
 .job-body li { position: relative; padding-left: 1.3rem; color: var(--text-2); font-size: .95rem; }
 .job-body li::before { content: '→'; position: absolute; left: 0; color: var(--yellow); font-family: var(--mono); font-size: .85rem; top: .1rem; }
