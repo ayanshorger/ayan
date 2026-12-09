@@ -344,6 +344,29 @@ kbd {
 .erp-bars i:nth-child(6) { height: 75%; } .erp-bars i:nth-child(7) { height: 45%; }
 
 .more-work { display: flex; justify-content: center; margin-top: 2.5rem; }
+.project-btn {
+    background: linear-gradient(135deg, #2563eb, #0d6efd);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.project-btn:hover {
+    background: linear-gradient(135deg, #1d4ed8, #0b5ed7);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(37, 99, 235, 0.35);
+}
+
 
 /* ---------- Experience ---------- */
 .jobs { display: grid; gap: 1rem; }
