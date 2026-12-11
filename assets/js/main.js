@@ -50,6 +50,88 @@
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
+  /* ---------- Cinematic intro background and full video player ---------- */
+  const introVideo = document.getElementById('cinema-video');
+  if (introVideo) {
+    const introSection = document.getElementById('intro');
+    const audioToggle = document.getElementById('cinema-audio-toggle');
+    const introDialog = document.getElementById('intro-dialog');
+    const introDialogClose = document.getElementById('intro-dialog-close');
+    const introFullVideo = document.getElementById('intro-full-video');
+    let introSectionVisible = false;
+
+    const updateAudioToggle = () => {
+      const soundOn = !introVideo.muted;
+      audioToggle.setAttribute('aria-pressed', String(soundOn));
+      audioToggle.setAttribute('aria-label', soundOn ? 'Mute intro video' : 'Turn intro video sound on');
+      audioToggle.querySelector('i').className = soundOn ? 'fas fa-volume-high' : 'fas fa-volume-xmark';
+      audioToggle.querySelector('span').textContent = soundOn ? 'Sound on' : 'Sound off';
+    };
+
+    const playIntroVideo = () => {
+      introVideo.play().catch(error => {
+        if (!['NotAllowedError', 'AbortError'].includes(error.name)) console.error('Could not play the introduction video:', error);
+      });
+    };
+
+    audioToggle.addEventListener('click', () => {
+      introVideo.muted = !introVideo.muted;
+      updateAudioToggle();
+      if (!introVideo.muted && introVideo.paused) playIntroVideo();
+    });
+
+    const introVideoObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        introSectionVisible = entry.isIntersecting;
+        if (introSectionVisible) {
+          if (!reduceMotion && !introDialog.open) {
+            introVideo.muted = true;
+            introVideo.loop = true;
+            updateAudioToggle();
+            playIntroVideo();
+          }
+        } else if (!introDialog.open) {
+          introVideo.pause();
+          introVideo.muted = true;
+          updateAudioToggle();
+        }
+      });
+    }, { threshold: 0.1 });
+    introVideoObs.observe(introSection);
+
+    document.querySelectorAll('.intro-open').forEach(button => {
+      button.addEventListener('click', () => {
+        introVideo.pause();
+        introDialog.showModal();
+        if (introFullVideo.readyState > 0) introFullVideo.currentTime = 0;
+        introFullVideo.play().catch(error => {
+          if (!['NotAllowedError', 'AbortError'].includes(error.name)) console.error('Could not play the full introduction video:', error);
+        });
+      });
+    });
+
+    const closeIntroDialog = () => introDialog.close();
+    introDialogClose.addEventListener('click', closeIntroDialog);
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && introDialog.open) {
+        event.preventDefault();
+        closeIntroDialog();
+      }
+    });
+    introDialog.addEventListener('cancel', event => {
+      event.preventDefault();
+      closeIntroDialog();
+    });
+    introDialog.addEventListener('click', event => {
+      if (event.target === introDialog) closeIntroDialog();
+    });
+    introDialog.addEventListener('close', () => {
+      introFullVideo.pause();
+      if (introFullVideo.readyState > 0) introFullVideo.currentTime = 0;
+      if (introSectionVisible && !reduceMotion) playIntroVideo();
+    });
+  }
+
   /* ---------- Rotating role ---------- */
   const roles = ['Automation & Internal Tools', 'Django & Flask Backends', 'AI-Powered Web Apps', 'React Frontends'];
   const roleEl = document.getElementById('rotating-role');

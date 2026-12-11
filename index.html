@@ -69,6 +69,7 @@
       <div class="nav-actions">
         <button class="kbd-btn" id="cmdk-open" type="button" aria-label="Open command palette"><i class="fas fa-magnifying-glass"></i><kbd>Ctrl K</kbd></button>
         <a href="assets/Ayan Shorger Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fas fa-file-arrow-down"></i><span>Résumé</span></a>
+        <button type="button" class="btn btn-primary btn-sm intro-nav-btn intro-open"><i class="fas fa-circle-play"></i><span>My intro</span></button>
         <a href="#contact" class="btn btn-primary btn-sm nav-hire">Let's talk</a>
         <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
           <i class="fas fa-bars"></i>
@@ -95,6 +96,7 @@
           </p>
 
           <div class="hero-actions">
+            <button type="button" class="btn btn-ghost intro-open"><i class="fas fa-circle-play"></i> Watch my intro</button>
             <a href="#work" class="btn btn-primary">View case studies <i class="fas fa-arrow-down"></i></a>
             <a href="assets/Ayan Shorger Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fas fa-file-arrow-down"></i> Download résumé</a>
           </div>
@@ -297,6 +299,7 @@
               </div>
               <h3 class="case-title">RNT College ERP</h3>
               <p class="case-sub">Complete college management system in Django</p>
+
               <dl class="case-steps">
                 <div><dt>Problem</dt><dd>College administration was spread across paperwork and separate tools, with no single source of truth.</dd></div>
                 <div><dt>Build</dt><dd>A full ERP with a clean <strong>role-based architecture</strong> — each type of user gets their own access and workflows — on a relational database with secure auth.</dd></div>
@@ -323,6 +326,8 @@
               <div class="case-top"><span class="case-num">03</span><span class="pill"><i class="fas fa-cart-shopping"></i> Full-stack</span></div>
               <h3 class="case-title">BuyZone</h3>
               <p class="case-sub">End-to-end e-commerce platform in Django</p>
+                       <a href="https://buyzone-2hjt.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-3 mt-2">
+    Visit Project <i class="bi bi-arrow-up-right ms-1"></i></a>
               <dl class="case-steps">
                 <div><dt>Problem</dt><dd>Build the full shopping journey — browse, cart, checkout, delivery tracking — with real business rules, not just a product grid.</dd></div>
                 <div><dt>Build</dt><dd>Modular Django apps: multi-filter search, wishlist, promo coupons, 3-step checkout with simulated UPI / card / COD, stock management, 5-stage order tracker, GST invoices, admin panel.</dd></div>
@@ -481,8 +486,26 @@
             <i class="fab fa-python"></i><div><strong>Advanced Python Programming</strong><span>Python Institute · 2023 · Verify ↗</span></div>
           </a>
           <div class="cert reveal"><i class="fas fa-medal"></i><div><strong>MLSU Merit Medal</strong><span>BCA College Topper · 8.67 CGPA</span></div></div>
-          <div class="cert reveal"><i class="fas fa-laptop-code"></i><div><strong>Google Lakhcity Hackathon</strong><span>Participant · built CanFighter · 2026</span></div></div>
+
         </div>
+      </div>
+    </section>
+
+    <!-- ================= INTRO VIDEO ================= -->
+    <section class="intro-cinema" id="intro" aria-labelledby="cinema-title">
+      <header class="cinema-heading">
+        <h2 class="cinema-title reveal" id="cinema-title">Meet me <em>beyond the résumé.</em></h2>
+      </header>
+      <div class="cinema-video-frame">
+        <div class="cinema-video-slot" id="cinema-video-slot">
+          <video id="cinema-video" class="cinema-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+            <source src="assets/images/opt/Ayan_video.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <button class="cinema-audio-toggle" id="cinema-audio-toggle" type="button" aria-label="Turn intro video sound on" aria-pressed="false">
+          <i class="fas fa-volume-xmark" aria-hidden="true"></i>
+          <span>Sound off</span>
+        </button>
       </div>
     </section>
 
@@ -544,6 +567,7 @@
       <a href="#home" class="logo"><span class="logo-prompt">~/</span>ayan<span class="logo-cursor">_</span></a>
       <p class="footer-text">Designed &amp; built by Ayan Shorger · © <span id="year">2026</span></p>
       <div class="footer-socials">
+        <button type="button" class="footer-intro-link intro-open"><i class="fas fa-circle-play"></i> Watch intro</button>
         <a href="https://github.com/ayanshorger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
         <a href="https://www.linkedin.com/in/ayan-shorger/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
         <a href="mailto:ayanshorger@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
@@ -551,6 +575,16 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="intro-dialog" id="intro-dialog" aria-label="Ayan Shorger's introduction video">
+    <div class="intro-dialog-frame">
+      <button class="intro-dialog-close" id="intro-dialog-close" type="button" aria-label="Close introduction video"><i class="fas fa-xmark"></i></button>
+      <video id="intro-full-video" class="intro-full-video" controls playsinline preload="none" aria-label="Ayan Shorger's full introduction video">
+        <source src="assets/images/opt/Ayan_video.mp4" type="video/mp4" />
+        Your browser does not support HTML video.
+      </video>
+    </div>
+  </dialog>
 
   <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
